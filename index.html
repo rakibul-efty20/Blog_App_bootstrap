@@ -1,11 +1,63 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Home template</title>
-</head>
-<body>
-    
-</body>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav
+      class="navbar navbar-expand-lg bg-white small border-bottom shadow-sm fixed-top custom-nav"
+    >
+      <div class="container">
+        <a href="index.html" class="navbar-brand">
+            <span class="brand-style brand-gradient">
+                BLOG2.2
+            </span>
+        </a>
+        <button
+        type="button"
+        class="navbar-toggler"
+        data-bs-target="#blog-navbar"
+        data-bs-toggle="collapse"
+        aria-controls="blog-navbar"
+        aria-expanded="false" 
+        aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="blog-navbar">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item" >
+                 <a href="#" class="nav-link text-dark">Home</a>
+                </li>
+                <li class="nav-item" >
+                 <a href="#" class="nav-link text-dark">Categories</a>
+                </li>
+                <li class="nav-item" >
+                 <a href="#" class="nav-link text-dark">Posts</a>
+                </li>
+                <li class="nav-item" >
+                 <a href="#" class="nav-link text-dark">Pages</a>
+                </li>
+                <li class="nav-item" >
+                 <a href="#" class="nav-link text-dark">Search</a>
+                </li>
+                <li class="nav-item" >
+                 <a href="#" class="nav-link text-dark">Default</a>
+                </li>
+            </ul>
+        </div>
+      </div>
+    </nav>
+    <!-- Navbar -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
 </html>
